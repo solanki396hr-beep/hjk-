@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Wellness | Yoga & Meditation</title>
+    <meta name="description" content="Discover a balanced and mindful lifestyle with Aura Wellness. Join our yoga and meditation sessions to elevate your physical and mental health.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-leaf"></i> Aura Wellness
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#programs">Yoga</a></li>
+                <li><a href="#meditation">Meditation</a></li>
+                <li><a href="#blog">Blog</a></li>
+            </ul>
+        </nav>
+        <div class="nav-actions">
+            <button class="btn-outline" id="tracker-btn"><i class="fa-solid fa-chart-line"></i> Dashboard</button>
+            <button class="btn-primary">Join a Session</button>
+        </div>
+        <div class="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in-up">Find Your Inner Peace</h1>
+            <p class="fade-in-up delay-1">Embark on a journey of holistic wellness, mindfulness, and healthy living. Reconnect with yourself today.</p>
+            <div class="hero-buttons fade-in-up delay-2">
+                <button class="btn-primary">Start Your Journey</button>
+                <button class="btn-outline light">Explore Classes</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container layout-grid">
+            <div class="about-text slide-in-left">
+                <h2>A Sanctuary for Your Soul</h2>
+                <p>At Aura Wellness, we believe in the power of mindfulness to transform lives. Our sanctuary offers a peaceful escape from the hustle and bustle of daily life, providing expert-led yoga and meditation sessions tailored to all levels.</p>
+                <p>Whether you're looking to build strength, reduce stress, or simply find a moment of stillness, our holistic approach will guide you towards a balanced and vibrant lifestyle.</p>
+                <ul class="features-list">
+                    <li><i class="fa-solid fa-check"></i> Certified Instructors</li>
+                    <li><i class="fa-solid fa-check"></i> Holistic Approach</li>
+                    <li><i class="fa-solid fa-check"></i> Welcoming Community</li>
+                </ul>
+            </div>
+            <div class="about-image slide-in-right">
+                <img src="assets/images/yoga_class_1777824668650.png" alt="Woman doing yoga">
+            </div>
+        </div>
+    </section>
+
+    <!-- Yoga Programs -->
+    <section id="programs" class="programs section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Yoga Programs</h2>
+                <p>Discover classes that align with your body and mind.</p>
+            </div>
+            <div class="cards-grid">
+                <!-- Program Card 1 -->
+                <div class="card">
+                    <img src="assets/images/yoga_vinyasa_1777826141927.png" alt="Vinyasa Flow">
+                    <div class="card-content">
+                        <span class="badge">Intermediate</span>
+                        <h3>Vinyasa Flow</h3>
+                        <p>A dynamic practice that connects breath with movement to build strength and flexibility.</p>
+                        <a href="#" class="link-btn">Book Class <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Program Card 2 -->
+                <div class="card">
+                    <img src="assets/images/yoga_class_1777824668650.png" alt="Hatha Yoga">
+                    <div class="card-content">
+                        <span class="badge badge-green">Beginner</span>
+                        <h3>Hatha Yoga</h3>
+                        <p>A gentle introduction to basic yoga postures, perfect for building a strong foundation.</p>
+                        <a href="#" class="link-btn">Book Class <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Program Card 3 -->
+                <div class="card">
+                    <img src="assets/images/yoga_vinyasa_1777826141927.png" alt="Power Yoga">
+                    <div class="card-content">
+                        <span class="badge badge-orange">Advanced</span>
+                        <h3>Power Yoga</h3>
+                        <p>An energetic and challenging class designed to push your limits and elevate your heart rate.</p>
+                        <a href="#" class="link-btn">Book Class <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meditation Section -->
+    <section id="meditation" class="meditation section-padding">
+        <div class="container layout-grid">
+            <div class="meditation-image">
+                <img src="assets/images/meditation_scene_1777825749047.png" alt="Meditation outdoors">
+            </div>
+            <div class="meditation-text">
+                <h2>Guided Meditation & Mindfulness</h2>
+                <p>Calm your mind and reduce stress with our curated meditation sessions. We offer a variety of techniques to help you cultivate inner peace.</p>
+                <div class="audio-player-container">
+                    <div class="audio-info">
+                        <h4>5-Minute Morning Calm</h4>
+                        <p>Guided Breathing Exercise</p>
+                    </div>
+                    <div class="audio-controls">
+                        <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+                        <div class="progress-bar">
+                            <div class="progress"></div>
+                        </div>
+                        <span class="time">00:00 / 05:00</span>
+                    </div>
+                </div>
+                <div class="meditation-list">
+                    <div class="med-item">
+                        <div class="icon"><i class="fa-solid fa-wind"></i></div>
+                        <div>
+                            <h4>Breathwork</h4>
+                            <p>Techniques to control stress and anxiety.</p>
+                        </div>
+                    </div>
+                    <div class="med-item">
+                        <div class="icon"><i class="fa-solid fa-spa"></i></div>
+                        <div>
+                            <h4>Sound Bath</h4>
+                            <p>Deep relaxation through healing frequencies.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing / Membership -->
+    <section class="pricing section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Membership Plans</h2>
+                <p>Choose a plan that fits your wellness journey.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Drop-In</h3>
+                    <div class="price">$20<span>/class</span></div>
+                    <ul>
+                        <li>Access to 1 live class</li>
+                        <li>Yoga mats provided</li>
+                        <li>No commitment</li>
+                    </ul>
+                    <button class="btn-outline">Book Now</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="popular-tag">Most Popular</div>
+                    <h3>Monthly Unlimited</h3>
+                    <div class="price">$89<span>/month</span></div>
+                    <ul>
+                        <li>Unlimited live classes</li>
+                        <li>Access to video library</li>
+                        <li>Personalized dashboard</li>
+                        <li>1-on-1 monthly check-in</li>
+                    </ul>
+                    <button class="btn-primary">Subscribe</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>Digital Only</h3>
+                    <div class="price">$29<span>/month</span></div>
+                    <ul>
+                        <li>Unlimited video library</li>
+                        <li>Guided audio meditations</li>
+                        <li>Daily wellness tracker</li>
+                    </ul>
+                    <button class="btn-outline">Subscribe</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Success Stories</h2>
+            </div>
+            <div class="testimonial-container">
+                <div class="testimonial-card">
+                    <div class="quote"><i class="fa-solid fa-quote-left"></i></div>
+                    <p>"Aura Wellness has completely transformed my mornings. The Vinyasa flow classes are energizing, and the meditation guides have helped me manage my anxiety significantly."</p>
+                    <div class="author">
+                        <img src="assets/images/yoga_class_1777824668650.png" alt="Sarah J.">
+                        <div>
+                            <h4>Sarah J.</h4>
+                            <span>Member since 2024</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Wellness Blog</h2>
+                <p>Insights on mental health, nutrition, and mindfulness.</p>
+            </div>
+            <div class="cards-grid">
+                <div class="card">
+                    <img src="assets/images/wellness_blog_1777826156167.png" alt="Nutrition">
+                    <div class="card-content">
+                        <span class="badge badge-green">Nutrition</span>
+                        <h3>Eating for Energy</h3>
+                        <p>Discover foods that boost your energy and support your daily yoga practice.</p>
+                        <a href="#" class="link-btn">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="assets/images/meditation_scene_1777825749047.png" alt="Mindfulness">
+                    <div class="card-content">
+                        <span class="badge">Mindfulness</span>
+                        <h3>The Art of Letting Go</h3>
+                        <p>How daily meditation can help you release anxiety and embrace the present moment.</p>
+                        <a href="#" class="link-btn">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="assets/images/wellness_blog_1777826156167.png" alt="Mental Health">
+                    <div class="card-content">
+                        <span class="badge badge-orange">Mental Health</span>
+                        <h3>Building Resilience</h3>
+                        <p>Simple psychological practices to stay strong during challenging times.</p>
+                        <a href="#" class="link-btn">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container layout-grid">
+            <div class="contact-info slide-in-left">
+                <h2>Get in Touch</h2>
+                <p>Have questions about our programs or memberships? We're here to help you on your wellness journey.</p>
+                <ul class="features-list">
+                    <li><i class="fa-solid fa-location-dot"></i> 123 Tranquil Lane, Wellness City</li>
+                    <li><i class="fa-solid fa-phone"></i> (555) 123-4567</li>
+                    <li><i class="fa-solid fa-envelope"></i> hello@aurawellness.com</li>
+                </ul>
+            </div>
+            <div class="contact-form-container slide-in-right">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary w-100">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="logo"><i class="fa-solid fa-leaf"></i> Aura Wellness</div>
+                <p>Empowering you to live a balanced, mindful, and healthy life through yoga and meditation.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#programs">Classes</a></li>
+                    <li><a href="#meditation">Meditation</a></li>
+                    <li><a href="#">Pricing</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe for wellness tips and updates.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Aura Wellness. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Wellness Tracker Dashboard Modal -->
+    <div class="modal" id="dashboard-modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Your Wellness Dashboard</h2>
+            <div class="dashboard-grid">
+                <div class="dash-card">
+                    <h3>Daily Goal</h3>
+                    <div class="circular-progress">
+                        <span class="progress-value">75%</span>
+                    </div>
+                    <p>45/60 Mins Activity</p>
+                </div>
+                <div class="dash-card">
+                    <h3>Mood Tracker</h3>
+                    <div class="mood-selector">
+                        <button class="mood-btn active">😊</button>
+                        <button class="mood-btn">😐</button>
+                        <button class="mood-btn">😔</button>
+                        <button class="mood-btn">😌</button>
+                    </div>
+                    <p>Current Mood: Calm</p>
+                </div>
+                <div class="dash-card full-width">
+                    <h3>Recommended for You</h3>
+                    <ul class="recommendation-list">
+                        <li><i class="fa-solid fa-play-circle"></i> 15 Min Evening Wind Down Yoga</li>
+                        <li><i class="fa-solid fa-headphones"></i> Sleep Meditation Audio</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating AI Chatbot -->
+    <div class="chatbot-container" id="chatbot-container">
+        <div class="chatbot-header">
+            <div class="chatbot-title">
+                <i class="fa-solid fa-leaf"></i> Aura Guide
+            </div>
+            <button class="chatbot-close" id="chatbot-close">&times;</button>
+        </div>
+        <div class="chatbot-messages" id="chatbot-messages">
+            <!-- Messages will appear here -->
+        </div>
+        <div class="chatbot-input-area">
+            <input type="text" id="chatbot-input" placeholder="Type your message...">
+            <button id="chatbot-send"><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+    </div>
+    
+    <button class="chatbot-toggle" id="chatbot-toggle">
+        <i class="fa-solid fa-message"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
